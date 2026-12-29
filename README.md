@@ -23,7 +23,7 @@ Neben meinem Studium entwickle ich Webanwendungen als Hobby und habe sowohl priv
 |----------|-------------|-------------|
 | [Virtelheld]([https://dragflick.com.au/](https://viertelheld.vercel.app/)) | Webprojekt im Lernbereich  | Next.js, Claude |
 | [Drag Flick](https://dragflick.com.au/) | Webprojekt im Hockey Sportbereich  | Next.js, Convex |
-| [Clubbel Partner]([https://www.clubbel.de/](https://b2b-info-ks91ijeg8-jakobwolf-create.vercel.app/)) | Plattform zur Vernetzung von Clubs und Kunden (Partnerseite) | Next.js, Node.js, Firebase |
+| [Clubbel Partner](https://www.clubbel.de/](https://b2b-info-ks91ijeg8-jakobwolf-create.vercel.app/)) | Plattform zur Vernetzung von Clubs und Kunden (Partnerseite) | Next.js, Node.js, Firebase |
 | [Clubbel](https://testme-fabf7.web.app/) | Kunden-Frontend des Clubbel-Ökosystems | React.js, Node.js, Firebase |
 | [Banext](https://banext.vercel.app/) | Im Rahmen meiner Bachelorarbeit entwickelte Webanwendung | React, Next.js |
 
